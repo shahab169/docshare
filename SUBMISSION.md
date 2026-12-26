@@ -6,7 +6,7 @@ A lightweight collaborative document editor: write, share with roles, and follow
 
 - **Live app:** https://docshare-production-359f3ac9.up.railway.app
 - **Walkthrough video:** https://www.loom.com/share/6b2407cd906c4d4f893eb12c90773540
-- **Google Drive folder:** [ADD DRIVE LINK]
+- **Google Drive folder:** https://drive.google.com/drive/folders/1i6BFTiReoG56okH_isoQhKF4lLyOyeCT?usp=drive_link
 - **Source code:** https://github.com/shahab169/docshare
 
 ## Demo accounts
