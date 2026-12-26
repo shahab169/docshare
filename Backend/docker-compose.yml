@@ -1,0 +1,21 @@
+# The development database. Start with: docker compose up -d --wait   (from the Backend folder)
+# Port 5433, so it does not clash with a PostgreSQL that is already on 5432.
+name: docshare
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: docshare
+      POSTGRES_USER: docshare
+      POSTGRES_PASSWORD: docshare-dev
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - docshare-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docshare -d docshare"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  docshare-data:

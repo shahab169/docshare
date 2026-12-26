@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Core/DocShare.Core.csproj" />
+  <Project Path="Application/DocShare.Application.csproj" />
+  <Project Path="Infrastructure/DocShare.Infrastructure.csproj" />
+  <Project Path="WebApi/DocShare.WebApi.csproj" />
+  <Folder Name="/Tests/">
+    <Project Path="Tests/DocShare.IntegrationTests/DocShare.IntegrationTests.csproj" />
+    <Project Path="Tests/DocShare.UnitTests/DocShare.UnitTests.csproj" />
+  </Folder>
+</Solution>

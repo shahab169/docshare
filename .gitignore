@@ -1,0 +1,9 @@
+# Backend and Frontend have their own .gitignore files.
+.env
+.env.*
+!.env.development
+*.local
+*.log
+.vs/
+.vscode/
+.idea/
